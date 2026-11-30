@@ -1,0 +1,33 @@
+---
+name: "Skill Search Check"
+description: "Read-only risk check for agent skill folders in your repo. Fails on high risk. Never runs the skill."
+author: "Mauricio Alonso Moya Tapia"
+branding:
+  icon: "search"
+  color: "purple"
+
+inputs:
+  paths:
+    description: "Skill folders in the workspace to check (space separated), e.g. skills/my-skill"
+    required: true
+  allow-incomplete:
+    description: "Set to true to let an INCOMPLETE verdict pass. HIGH RISK still fails."
+    required: false
+    default: "false"
+
+outputs:
+  verdict:
+    description: "Worst verdict: HIGH RISK, INCOMPLETE or NO HIGH FINDINGS (not proof of safety)."
+    value: ${{ steps.gate.outputs.verdict }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Check the skill folders
+      id: gate
+      shell: bash
+      env:
+        SS_PATHS: ${{ inputs.paths }}
+        SS_ALLOW_INCOMPLETE: ${{ inputs.allow-incomplete }}
+        SS_ACTION_PATH: ${{ github.action_path }}
+      run: python3 -I "$SS_ACTION_PATH/scripts/action_check.py"

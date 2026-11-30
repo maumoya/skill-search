@@ -7,3 +7,5 @@
 - [SKILL.md](skills/skill-search/SKILL.md): the agent instructions
 - [Admission checklist](skills/skill-search/references/admission.md): what to check before adding a skill
 - [SECURITY](SECURITY.md): how to report a problem
+- [GitHub Action](action.yml): fails a CI job on a risky skill folder
+- [Evals](evals/triggers.json): trigger queries; cases sit beside it

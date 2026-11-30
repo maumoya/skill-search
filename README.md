@@ -1,7 +1,16 @@
 <p align="center">
+  <img src="assets/header.svg" width="100%" alt="Skill Search by Mauricio Alonso Moya Tapia: searches what you have, checks a folder, never installs or runs anything">
+</p>
+
+<p align="center">
+  <a href="https://github.com/maumoya/skill-search/actions/workflows/lint.yml"><img src="https://github.com/maumoya/skill-search/actions/workflows/lint.yml/badge.svg" alt="Lint and tests"></a>
   <img src="https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-7c5cfc" alt="Claude Code skill and plugin">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
   <img src="https://img.shields.io/badge/privacy-no%20tracking%20%C2%B7%20no%20data%20collected-7c5cfc" alt="Privacy: no tracking, no data collected">
+</p>
+
+<p align="center">
+  <img src="assets/demo.gif" width="720" alt="Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run">
 </p>
 
 # Skill Search
@@ -52,6 +61,20 @@ Every verdict carries `UNTRUSTED / not admitted` and a SHA-256 of what was read.
 Unicode, HTML comments, commands that run when a skill loads, hooks, MCP servers, broad tool permissions,
 permission bypass flags, access to keys and cookies, embedded secrets, persistence, changes to agent settings,
 destructive commands, switched-off protections, network calls, package installs, symlinks and binaries.
+
+## In GitHub Actions
+
+Check the skill folders in your own repository on every pull request:
+
+```yaml
+- uses: actions/checkout@v4
+- uses: maumoya/skill-search@v0.1.0
+  with:
+    paths: skills/my-skill
+```
+
+The job fails on `HIGH RISK`, and on `INCOMPLETE` unless you set `allow-incomplete: true`. `paths` takes several
+folders separated by spaces. The output `verdict` is the worst one found. A passing job is not proof of safety.
 
 ## Guard rails in the code
 

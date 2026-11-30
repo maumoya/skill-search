@@ -1,0 +1,17 @@
+{
+  "skill": "skill-search",
+  "queries": [
+    {"text": "/skill-search merge pdf files", "trigger": true},
+    {"text": "is there a skill for writing release notes?", "trigger": true},
+    {"text": "find a skill that can fill in PDF forms", "trigger": true},
+    {"text": "which skill do I have for spreadsheets?", "trigger": true},
+    {"text": "how do I do database migrations here, is there something already installed that helps?", "trigger": true},
+    {"text": "I have a skill folder in ./downloads/notes-tidy, is it safe to add?", "trigger": true},
+    {"text": "can you extend yourself so you can draw diagrams? look for options", "trigger": true, "holdout": true},
+    {"text": "before I add this plugin from my disk, check it for risks", "trigger": true, "holdout": true},
+    {"text": "merge these two PDF files into one", "trigger": false},
+    {"text": "fix the failing unit test in tests/test_app.py", "trigger": false},
+    {"text": "search the codebase for where we parse dates", "trigger": false},
+    {"text": "how do I undo my last git commit?", "trigger": false, "holdout": true}
+  ]
+}
