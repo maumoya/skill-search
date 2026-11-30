@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "skill-search",
+  "description": "Search-only skill discovery with a read-only pre-admission check.",
+  "owner": {
+    "name": "Mauricio Alonso Moya Tapia"
+  },
+  "plugins": [
+    {
+      "name": "skill-search",
+      "description": "Find agent skills without installing anything, and check a local skill folder for risks.",
+      "source": "./",
+      "category": "development",
+      "keywords": ["agent-skills", "security", "supply-chain"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Skill Search
+
+> Search-only agent skill: finds installed skills, labels outside ones untrusted, and reports risks in a local
+> skill folder. Offline, read only, never installs or runs anything. MIT, by Mauricio Alonso Moya Tapia.
+
+- [README](README.md): install, use, guard rails and limits
+- [SKILL.md](skills/skill-search/SKILL.md): the agent instructions
+- [Admission checklist](skills/skill-search/references/admission.md): what to check before adding a skill
+- [SECURITY](SECURITY.md): how to report a problem

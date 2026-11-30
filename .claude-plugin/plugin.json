@@ -1,0 +1,13 @@
+{
+  "name": "skill-search",
+  "version": "0.1.0",
+  "description": "Find agent skills without installing anything. Searches the skills on this machine, labels outside ones untrusted, and checks a local skill folder for risks. Offline and read only.",
+  "author": {
+    "name": "Mauricio Alonso Moya Tapia",
+    "url": "https://github.com/maumoya"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/maumoya/skill-search",
+  "repository": "https://github.com/maumoya/skill-search",
+  "keywords": ["claude-code", "agent-skills", "skill-search", "security", "supply-chain", "prompt-injection"]
+}
