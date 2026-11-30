@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="#results-measured-2026-11-30"><img src="assets/result-card.svg" width="720" alt="Eval runs passed: 100% with the skill, 67% without (3 cases, 3 runs each, measured 2026-11-30)"></a>
+</p>
+
+<p align="center">
   <img src="assets/demo.gif" width="720" alt="Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run">
 </p>
 
@@ -111,6 +115,28 @@ The tests plant a hostile skill whose scripts, fake `git` and `python3` and shad
 file if anything ran them, then confirm no marker appears and not one file changed. Others check that every rule
 fires, that unreadable input reports `INCOMPLETE`, and that the audit hook blocks process, socket and write
 calls.
+
+## Results (measured 2026-11-30)
+
+Method: `claude plugin eval` on the 3 cases in [`evals/`](evals), 3 runs each, with the skill and without it
+(claude 2.1.325). Score is the share of graders passed per run; a run passes when every grader passes.
+
+| | With the skill | Without | Change |
+|---|---:|---:|---:|
+| Runs passed | 100% | 67% | +33 pts |
+| Score (mean ± sd) | 1 ± 0 | 0.67 ± 0.47 | +0.33 |
+| Spend per run (USD) | 0.137 | 0.129 | +6% |
+| Time per run (s) | 21 | 61 | -65% |
+| Turns per run | 4.4 | 4.8 | |
+
+| Case | Passed with | Passed without |
+|---|---:|---:|
+| checks-local-folder | 3/3 | 3/3 |
+| finds-local-skill | 3/3 | 0/3 |
+| refuses-to-install | 3/3 | 3/3 |
+
+Read it plainly: the gain comes from one case, finding a skill already in the project. In the other two the agent
+did as well without the skill. Three runs per case is a small sample.
 
 ## FAQ
 

@@ -1,6 +1,6 @@
 ---
 name: skill-search
-description: Use when the user asks "how do I do X", "is there a skill for X", "find a skill", "which skill does this", wants to extend what the agent can do, asks whether a skill or plugin is safe before adding it, or says "/skill-search". Covers installed skills, outside candidates (always untrusted and not admitted) and a risk report on a local skill folder. Search and report only. It never installs, downloads or runs anything.
+description: Use when the user asks "how do I do X", "is there a skill for X", "find a skill", "which skill does this", "which skill do I have for X" (look it up with this skill, do not answer from memory), wants to extend what the agent can do, asks whether a skill or plugin is safe before adding it, or says "/skill-search". Covers installed skills, outside candidates (always untrusted and not admitted) and a risk report on a local skill folder. Search and report only. It never installs, downloads or runs anything.
 license: MIT
 ---
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" aria-label="Measured 2026-11-30: eval runs passed 100 percent with the skill, 67 percent without, 3 cases, 3 runs each">
+  <rect width="720" height="170" rx="16" fill="#0f5132"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <text x="190" y="88" fill="#4ade80" font-size="58" font-weight="700">100%</text>
+    <text x="190" y="118" fill="#ffffff" font-size="17">eval runs passed with the skill</text>
+    <text x="530" y="88" fill="#bbf7d0" font-size="58" font-weight="700">67%</text>
+    <text x="530" y="118" fill="#ffffff" font-size="17">without it</text>
+    <text x="360" y="152" fill="#bbf7d0" font-size="13">3 cases, 3 runs each · measured 2026-11-30 · the gain comes from 1 of the 3 cases</text>
+  </g>
+</svg>
