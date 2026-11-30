@@ -96,7 +96,7 @@ is the agent's own search tool, and the skill tells it to send only generic task
 
 **Why not let it install the winner?** Because "found it" is not "reviewed it". Adding a skill stays your action.
 
-**Windows?** The tests run on Linux and macOS. Windows is untested.
+**Windows?** Tested on macOS; the CI workflow runs the tests on Linux. Windows is untested.
 
 ## About the author
 
