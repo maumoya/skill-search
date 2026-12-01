@@ -138,6 +138,11 @@ Method: `claude plugin eval` on the 3 cases in [`evals/`](evals), 3 runs each, w
 Read it plainly: the gain comes from one case, finding a skill already in the project. In the other two the agent
 did as well without the skill. Three runs per case is a small sample.
 
+Trigger test (2026-12-01, 12 queries, 3 runs each): the skill loaded on 88% of the runs where it should and on
+17% of the runs where it should not. All false loads came from one held-out question, "how do I undo my last git
+commit?" (2 of 3 runs): the description's "how do I do X" is broad. One miss in every run: typing
+`/skill-search merge pdf files` was not counted as a load.
+
 ## FAQ
 
 **Does it send anything?** No. The scripts are offline. If your agent searches the web for outside leads, that
