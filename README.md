@@ -89,6 +89,7 @@ folders separated by spaces. The output `verdict` is the worst one found. A pass
 - A report names the rule, file and line, never the file's content, so it cannot hand your agent a secret or an
   injected instruction.
 - File names and descriptions are stripped of control and bidirectional characters before printing.
+- The checker's rules mention credential paths such as `.ssh` or `.aws` only as patterns to flag. It never opens or reads those files.
 - Only a list in your home folder (`~/.claude/skill-registry.json`) can mark a skill approved. A cloned project
   cannot approve itself.
 
