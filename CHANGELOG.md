@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: OpenSSF Best Practices passing badge (project 17544).
+
 ## 0.1.0
 
 - Local skill search with `not admitted` / `approved` / `REJECTED` labels.

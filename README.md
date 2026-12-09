@@ -6,6 +6,7 @@
   <a href="https://github.com/maumoya/skill-search/actions/workflows/lint.yml"><img src="https://github.com/maumoya/skill-search/actions/workflows/lint.yml/badge.svg" alt="Lint and tests"></a>
   <img src="https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-7c5cfc" alt="Claude Code skill and plugin">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
+  <a href="https://www.bestpractices.dev/projects/17544"><img src="https://www.bestpractices.dev/projects/17544/badge" alt="OpenSSF Best Practices: passing"></a>
   <img src="https://img.shields.io/badge/privacy-no%20tracking%20%C2%B7%20no%20data%20collected-7c5cfc" alt="Privacy: no tracking, no data collected">
 </p>
 
