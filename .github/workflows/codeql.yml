@@ -1,4 +1,4 @@
-# CodeQL: static analysis (SAST) of this repository's GitHub Actions workflows.
+# CodeQL: static analysis (SAST) of the Python scripts and GitHub Actions workflows.
 # Findings appear under Security > Code scanning. Required to pass before merging to main.
 name: CodeQL
 
@@ -30,9 +30,7 @@ jobs:
       - name: Initialize CodeQL
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
-          languages: actions
+          languages: actions, python
 
       - name: Analyze
         uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
-        with:
-          category: "/language:actions"
